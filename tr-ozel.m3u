@@ -1,7 +1,5 @@
 #EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="" group-title="Ulusal",TRT 1 (HD)
 https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT2.tr" tvg-logo="" group-title="Ulusal",TRT 2 (HD)
-https://tv-trt2.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="" group-title="Ulusal",Kanal D (HD)
 https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
 #EXTINF:-1 tvg-id="Kanal7.tr" tvg-logo="" group-title="Ulusal",Kanal 7 (HD)

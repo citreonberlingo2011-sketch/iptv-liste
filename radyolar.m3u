@@ -1,0 +1,44 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="TRT-FM.tr" tvg-name="TRT FM" group-title="Pop ve Genel" radio="true",TRT FM
+https://radio-trtFM.live.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="PowerTurk.tr" tvg-name="Power Türk" group-title="Pop ve Genel" radio="true",Power Türk
+https://listen.powerapp.com.tr/powerturk/mpeg/icecast.audio
+#EXTINF:-1 tvg-id="PowerFM.tr" tvg-name="Power FM" group-title="Pop ve Genel" radio="true",Power FM
+https://listen.powerapp.com.tr/powerfm/mpeg/icecast.audio
+#EXTINF:-1 tvg-id="Number1FM.tr" tvg-name="Number1 FM" group-title="Pop ve Genel" radio="true",Number1 FM
+https://n10101m.mediatriple.net/numberone/
+#EXTINF:-1 tvg-id="Number1TurkFM.tr" tvg-name="Number1 Türk FM" group-title="Pop ve Genel" radio="true",Number1 Türk FM
+https://n10101m.mediatriple.net/numberoneturk/
+#EXTINF:-1 tvg-id="AlemFM.tr" tvg-name="Alem FM" group-title="Pop ve Genel" radio="true",Alem FM
+https://turkmedya.radyotvonline.com/alemfm/mpeg/icecast.audio
+#EXTINF:-1 tvg-id="JoyTurk.tr" tvg-name="JoyTürk" group-title="Pop ve Genel" radio="true",JoyTürk
+https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK.mp3
+
+#EXTINF:-1 tvg-id="KralFM.tr" tvg-name="Kral FM" group-title="Arabesk ve Fantazi" radio="true",Kral FM
+https://kralwmp.radyotvonline.com/
+#EXTINF:-1 tvg-id="KralPop.tr" tvg-name="Kral Pop Radyo" group-title="Pop ve Genel" radio="true",Kral Pop Radyo
+https://kralpopwmp.radyotvonline.com/
+#EXTINF:-1 tvg-id="BabaRadyo.tr" tvg-name="Baba Radyo" group-title="Arabesk ve Fantazi" radio="true",Baba Radyo
+https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadyoSeymen.tr" tvg-name="Radyo Seymen" group-title="Arabesk ve Fantazi" radio="true",Radyo Seymen
+https://yayin.radyoseymen.com.tr:1070/stream
+
+#EXTINF:-1 tvg-id="TRT-Nagme.tr" tvg-name="TRT Nağme" group-title="Sanat ve Halk Müziği" radio="true",TRT Nağme
+https://radio-trtnagme.live.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT-Turku.tr" tvg-name="TRT Türkü" group-title="Sanat ve Halk Müziği" radio="true",TRT Türkü
+https://radio-trtturku.live.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRT-Radyo1.tr" tvg-name="TRT Radyo 1" group-title="Haber ve Kültür" radio="true",TRT Radyo 1
+https://radio-trtradyo1.live.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT-HaberRadyo.tr" tvg-name="TRT Radyo Haber" group-title="Haber ve Kültür" radio="true",TRT Radyo Haber
+https://radio-trtradyohaber.live.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="NTVRadyo.tr" tvg-name="NTV Radyo" group-title="Haber ve Kültür" radio="true",NTV Radyo
+https://ntvrdfms.radyotvonline.com/ntvradyo/playlist.m3u8
+#EXTINF:-1 tvg-id="AHaberRadyo.tr" tvg-name="A Haber Radyo" group-title="Haber ve Kültür" radio="true",A Haber Radyo
+https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ASporRadyo.tr" tvg-name="A Spor Radyo" group-title="Spor" radio="true",A Spor Radyo
+https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
+#EXTINF:-1 tvg-id="RadyoSpor.tr" tvg-name="Radyo Spor" group-title="Spor" radio="true",Radyo Spor
+https://radyospor.turkhosted.com/best/radyospor.stream/playlist.m3u8

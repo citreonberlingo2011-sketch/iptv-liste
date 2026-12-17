@@ -1,37 +1,37 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="KRAL-POP.tr" tvg-name="Kral Pop Radyo" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn1.kralmuzik.com.tr%2Fmedia%2Fcontent%2F19-05%2F20%2Fkralpop.png&w=192&h=192&fit=contain&cbg=17263a&bg=17263a&output=png" group-title="Radyo - Pop",Kral Pop Radyo
+#EXTINF:-1 tvg-id="KRAL-POP.tr" tvg-name="Kral Pop Radyo" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-kral-pop.png" group-title="Radyo - Pop",Kral Pop Radyo
 https://dygedge.radyotvonline.net/kralpop/playlist.m3u8
-#EXTINF:-1 tvg-id="POWERTURK.tr" tvg-name="PowerTürk" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn.powergroup.com.tr%2Fimage%2F400x400%2Fpowerapp%2Fchannels%2Fv3%2Flogo_34.png%3Fv%3D12&w=192&h=192&fit=contain&cbg=17263a&bg=17263a&output=png" group-title="Radyo - Pop",PowerTürk
+#EXTINF:-1 tvg-id="POWERTURK.tr" tvg-name="PowerTürk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-powerturk.png" group-title="Radyo - Pop",PowerTürk
 https://listen.powerapp.com.tr/powerturk/128/icecast.audio
-#EXTINF:-1 tvg-id="SUPER-FM.tr" tvg-name="Süper FM" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fmediacdns.karnaval.com%2Fmedia%2Fstation_media%2F1%2Flogos%2Fapple_tv_logo.png%3Fv%3D301024040800&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Pop",Süper FM
+#EXTINF:-1 tvg-id="SUPER-FM.tr" tvg-name="Süper FM" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-super-fm.png" group-title="Radyo - Pop",Süper FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM.mp3
-#EXTINF:-1 tvg-id="TRT-FM.tr" tvg-name="TRT FM" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Ftrt-public-static.trt.com.tr%2Feradyo%2Fpublic%2Fdm_upload%2Fmodul2%2Fdd24ba9f-7f22-4b79-a226-9704169bd953.png&w=192&h=192&fit=contain&cbg=17263a&bg=17263a&output=png" group-title="Radyo - Pop",TRT FM
+#EXTINF:-1 tvg-id="TRT-FM.tr" tvg-name="TRT FM" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-trt-fm.png" group-title="Radyo - Pop",TRT FM
 https://trt.radyotvonline.net/trtfm
-#EXTINF:-1 tvg-id="POP-TR.tr" tvg-name="Pop TR" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fmediacdns.karnaval.com%2Fmedia%2Fstation_media%2F374%2Flogos%2Fapple_tv_logo.png%3Fv%3D021026015105&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Pop",Pop TR
+#EXTINF:-1 tvg-id="POP-TR.tr" tvg-name="Pop TR" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-pop-tr.png" group-title="Radyo - Pop",Pop TR
 https://playerservices.streamtheworld.com/api/livestream-redirect/POP_TR.mp3
-#EXTINF:-1 tvg-id="POP90.tr" tvg-name="Pop90" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fmediacdns.karnaval.com%2Fmedia%2Fstation_media%2F41%2Flogos%2Fapple_tv_logo.png%3Fv%3D160117041739&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Pop",Pop90
+#EXTINF:-1 tvg-id="POP90.tr" tvg-name="Pop90" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-pop90.png" group-title="Radyo - Pop",Pop90
 https://playerservices.streamtheworld.com/api/livestream-redirect/POP90.mp3
-#EXTINF:-1 tvg-id="POWERTURK-TAPTAZE.tr" tvg-name="PowerTürk Taptaze" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn.powergroup.com.tr%2Fimage%2F400x400%2Fpowerapp%2Fchannels%2Fv3%2Flogo_43.png%3Fv%3D8&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Pop",PowerTürk Taptaze
+#EXTINF:-1 tvg-id="POWERTURK-TAPTAZE.tr" tvg-name="PowerTürk Taptaze" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-powerturk-taptaze.png" group-title="Radyo - Pop",PowerTürk Taptaze
 https://live.powerapp.com.tr/powerturktaptaze/128/playlist.m3u8
-#EXTINF:-1 tvg-id="SLOWTURK.tr" tvg-name="SlowTürk" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fd3cynltizvi9oa.cloudfront.net%2Fimage%2F85%2F330x175%2Flogo_86effc2be4.webp.webp&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Slow",SlowTürk
+#EXTINF:-1 tvg-id="SLOWTURK.tr" tvg-name="SlowTürk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-slowturk.png" group-title="Radyo - Slow",SlowTürk
 https://stream.radyotvonline.net/hls/play/slowturk.m3u8
-#EXTINF:-1 tvg-id="JOYTURK.tr" tvg-name="JoyTürk" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fmediacdns.karnaval.com%2Fmedia%2Fstation_media%2F4%2Flogos%2Fapple_tv_logo.png%3Fv%3D290426042457&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Slow",JoyTürk
+#EXTINF:-1 tvg-id="JOYTURK.tr" tvg-name="JoyTürk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-joyturk.png" group-title="Radyo - Slow",JoyTürk
 https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK.mp3
-#EXTINF:-1 tvg-id="JOYTURK-AKUSTIK.tr" tvg-name="JoyTürk Akustik" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fmediacdns.karnaval.com%2Fmedia%2Fstation_media%2F9%2Flogos%2Fapple_tv_logo.png%3Fv%3D190226021751&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Slow",JoyTürk Akustik
+#EXTINF:-1 tvg-id="JOYTURK-AKUSTIK.tr" tvg-name="JoyTürk Akustik" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-joyturk-akustik.png" group-title="Radyo - Slow",JoyTürk Akustik
 https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK.mp3
-#EXTINF:-1 tvg-id="POWERTURK-SLOW.tr" tvg-name="PowerTürk Slow" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn.powergroup.com.tr%2Fimage%2F400x400%2Fpowerapp%2Fchannels%2Fv3%2Flogo_2450.png%3Fv%3D8&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Slow",PowerTürk Slow
+#EXTINF:-1 tvg-id="POWERTURK-SLOW.tr" tvg-name="PowerTürk Slow" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-powerturk-slow.png" group-title="Radyo - Slow",PowerTürk Slow
 https://live.powerapp.com.tr/powerturkslow/128/playlist.m3u8
-#EXTINF:-1 tvg-id="POWERTURK-AKUSTIK.tr" tvg-name="PowerTürk Akustik" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn.powergroup.com.tr%2Fimage%2F400x400%2Fpowerapp%2Fchannels%2Fv3%2Flogo_42.png%3Fv%3D8&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Slow",PowerTürk Akustik
+#EXTINF:-1 tvg-id="POWERTURK-AKUSTIK.tr" tvg-name="PowerTürk Akustik" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-powerturk-akustik.png" group-title="Radyo - Slow",PowerTürk Akustik
 https://live.powerapp.com.tr/powerturkakustik/128/playlist.m3u8
-#EXTINF:-1 tvg-id="TURKUVAZ-ROMANTIK.tr" tvg-name="Turkuvaz Romantik" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fwww.turkuvazradyolar.com%2Fimages%2Fstations%2Fstation-12-v2.png&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Slow",Turkuvaz Romantik
+#EXTINF:-1 tvg-id="TURKUVAZ-ROMANTIK.tr" tvg-name="Turkuvaz Romantik" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-turkuvaz-romantik.png" group-title="Radyo - Slow",Turkuvaz Romantik
 https://trkvz-radyolar.ercdn.net/turkuvazromantik/playlist.m3u8
-#EXTINF:-1 tvg-id="TRT-RADYO-HABER.tr" tvg-name="TRT Radyo Haber" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Ftrt-public-static.trt.com.tr%2Feradyo%2Fpublic%2Fdm_upload%2Fmodul2%2F20d0b80f-bb7a-4fcb-9a61-88662ebcb2dc.png&w=192&h=192&fit=contain&cbg=17263a&bg=17263a&output=png" group-title="Radyo - Haber",TRT Radyo Haber
+#EXTINF:-1 tvg-id="TRT-RADYO-HABER.tr" tvg-name="TRT Radyo Haber" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-trt-radyo-haber.png" group-title="Radyo - Haber",TRT Radyo Haber
 https://trt.radyotvonline.net/trthaber
-#EXTINF:-1 tvg-id="NTV-RADYO.tr" tvg-name="NTV Radyo" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn.ntvradyo.com.tr%2Fimages%2Fsvg%2Flogo.svg&w=192&h=192&fit=contain&cbg=17263a&bg=17263a&output=png" group-title="Radyo - Haber",NTV Radyo
+#EXTINF:-1 tvg-id="NTV-RADYO.tr" tvg-name="NTV Radyo" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-ntv-radyo.png" group-title="Radyo - Haber",NTV Radyo
 https://dygedge.radyotvonline.net/ntvradyo/playlist.m3u8
-#EXTINF:-1 tvg-id="CNN-TURK-RADYO.tr" tvg-name="CNN TÜRK Radyo" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fwww.turkradyodinle.com%2Fstations%2Flogos%2Fcnn-turk-radyo.png&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Haber",CNN TÜRK Radyo
+#EXTINF:-1 tvg-id="CNN-TURK-RADYO.tr" tvg-name="CNN TÜRK Radyo" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-cnn-turk-radyo.png" group-title="Radyo - Haber",CNN TÜRK Radyo
 https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8
-#EXTINF:-1 tvg-id="A-HABER-RADYO.tr" tvg-name="A Haber Radyo" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fwww.turkuvazradyolar.com%2Fimages%2Fstations%2Fstation-8.png&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Haber",A Haber Radyo
+#EXTINF:-1 tvg-id="A-HABER-RADYO.tr" tvg-name="A Haber Radyo" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-a-haber-radyo.png" group-title="Radyo - Haber",A Haber Radyo
 https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
-#EXTINF:-1 tvg-id="A-PARA-RADYO.tr" tvg-name="A Para Radyo" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fwww.turkuvazradyolar.com%2Fimages%2Fstations%2Fstation-11.png&w=192&h=192&fit=contain&cbg=ffffff&bg=ffffff&output=png" group-title="Radyo - Haber",A Para Radyo
+#EXTINF:-1 tvg-id="A-PARA-RADYO.tr" tvg-name="A Para Radyo" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-a-para-radyo.png" group-title="Radyo - Haber",A Para Radyo
 https://trkvz-radyolar.ercdn.net/apararadyo/playlist.m3u8

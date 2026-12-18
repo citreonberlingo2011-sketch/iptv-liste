@@ -6,7 +6,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTINF:-1 tvg-id="KanalD.tr" tvg-name="Kanal D" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-kanald.png" group-title="Ulusal TV",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="Show TV" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-showtv.png" group-title="Ulusal TV",Show TV
-https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW TV" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-now.png" group-title="Ulusal TV",NOW TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-tv8.png" group-title="Ulusal TV",TV8
@@ -25,6 +25,14 @@ https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 https://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8
 #EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-dmax.png" group-title="Ulusal TV",DMAX
 https://dygvideo.dygdigital.com/live/hls/dmaxdai?m3u8
+#EXTINF:-1 tvg-id="MeltemTV.tr" tvg-name="Meltem TV" tvg-logo="https://i.imgur.com/C3m6w5S.png" group-title="Ulusal TV",Meltem TV
+https://vhxyrsly.rocketcdn.com/meltemtv/chunklist.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-name="Star TV" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Ulusal TV",Star TV
+https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718
+#EXTINF:-1 tvg-id="tabiitv.tr" tvg-name="Tabii TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Tabii_-_TRT_Logo.png/500px-Tabii_-_TRT_Logo.png" group-title="Ulusal TV",Tabii TV
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
+#EXTINF:-1 tvg-id="Tivi6.tr" tvg-name="Tivi 6" tvg-logo="https://i.imgur.com/Mbi0jbz.png" group-title="Ulusal TV",Tivi 6
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
 #EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT Haber" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-trthaber.png" group-title="Haber",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="NTV.tr" tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-ntv.png" group-title="Haber",NTV
@@ -47,6 +55,20 @@ https://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-id="Ekoturk.tr" tvg-name="Ekotürk" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-ekoturk.png" group-title="Haber",Ekotürk
 https://cdn.ekoturk.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-name="Bengü Türk" tvg-logo="https://i.imgur.com/p3ON1oX.png" group-title="Haber",Bengü Türk
+https://tv.ensonhaber.com/benguturk/benguturk_720p.m3u8
+#EXTINF:-1 tvg-id="ekoltv.tr" tvg-name="Ekol TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXuA8GFBdBFADQQ9qaiYFZ3rhIee6IL9VduN-xT1EUpQ&s=10" group-title="Haber",Ekol TV
+https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
+#EXTINF:-1 tvg-id="Haber61TV.tr" tvg-name="Haber 61" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="Haber",Haber 61
+http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-name="Haber Global" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="Haber",Haber Global
+https://tv.ensonhaber.com/haberglobal/haberglobal_720p.m3u8
+#EXTINF:-1 tvg-id="Tele1.tr" tvg-name="TELE 1" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",TELE 1
+https://tele1-live.ercdn.net/tele1/tele1_1080p.m3u8
+#EXTINF:-1 tvg-id="TRTArabi.tr" tvg-name="TRT Arabi" tvg-logo="https://i.imgur.com/dEfI2M9.png" group-title="Haber",TRT Arabi
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="Haber",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT Spor" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-trtspor.png" group-title="Spor",TRT Spor
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT Spor Yıldız" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-trtsporyildiz.png" group-title="Spor",TRT Spor Yıldız
@@ -54,9 +76,19 @@ https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-aspor.png" group-title="Spor",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="TJKTV.tr" tvg-name="TJK TV" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-tjktv.png" group-title="Spor",TJK TV
-https://tjktv-live.tjk.org/tjktv.m3u8
+https://tjktv-live.tjk.org/tjktv_1080p.m3u8
+#EXTINF:-1 tvg-id="FBTV.tr" tvg-name="FB TV" tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="Spor",FB TV
+https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="A2TV.tr" tvg-name="A2" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-a2tv.png" group-title="Sinema ve dizi",A2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 tvg-id="Cine1.tr" tvg-name="Cine 1" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="Sinema ve dizi",Cine 1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="dizitv.tr" tvg-name="Dizi TV" tvg-logo="https://i.tmgrup.com.tr/rt/2023/06/02/1685720299762.png" group-title="Sinema ve dizi",Dizi TV
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
+#EXTINF:-1 tvg-id="filmscreen.tr" tvg-name="Film Screen HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEmbt4i-R75A9lCRAO-UYb9Kmlk2fbav3lkEQfoKNKFg&s=10" group-title="Sinema ve dizi",Film Screen HD
+https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
+#EXTINF:-1 tvg-id="sdmsinema.tr" tvg-name="SDM Sinema" tvg-logo="https://e7.pngegg.com/pngimages/879/420/png-clipart-film-video-production-television-graphy-cine-miscellaneous-label-thumbnail.png" group-title="Sinema ve dizi",SDM Sinema
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-name="TRT Belgesel" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-trtbelgesel.png" group-title="Belgesel ve kültür",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTTurk.tr" tvg-name="TRT Türk" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-trtturk.png" group-title="Belgesel ve kültür",TRT Türk
@@ -67,6 +99,8 @@ https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="CiftciTV.tr" tvg-name="Çiftçi TV" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-ciftcitv.png" group-title="Belgesel ve kültür",Çiftçi TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
+#EXTINF:-1 tvg-id="TRTEBA.tr" tvg-name="TRT EBA Ortaokul" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png" group-title="Belgesel ve kültür",TRT EBA Ortaokul
+https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Çocuk" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-trtcocuk.png" group-title="Çocuk",TRT Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-name="TRT Diyanet Çocuk" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-trtdiyanetcocuk.png" group-title="Çocuk",TRT Diyanet Çocuk
@@ -75,6 +109,8 @@ https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="Minika GO" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-minikago.png" group-title="Çocuk",Minika GO
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="ZarokTV.tr" tvg-name="Zarok TV Kürtçe" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="Çocuk",Zarok TV Kürtçe
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Müzik" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-trtmuzik.png" group-title="Müzik",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-name="PowerTürk TV" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-powerturktv.png" group-title="Müzik",PowerTürk TV
@@ -85,6 +121,24 @@ https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DreamTurk.tr" tvg-name="Dream Türk" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-dreamturk.png" group-title="Müzik",Dream Türk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+#EXTINF:-1 tvg-id="KralPopTV.tr" tvg-name="Kral Pop TV" tvg-logo="https://i.imgur.com/ch365lh.png" group-title="Müzik",Kral Pop TV
+http://dygvideo.dygdigital.com/live/hls/kralpop
+#EXTINF:-1 tvg-id="Number1Ask.tr" tvg-name="NR1 Aşk" tvg-logo="https://i.imgur.com/slwbux7.png" group-title="Müzik",NR1 Aşk
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Number1Damar.tr" tvg-name="NR1 Damar" tvg-logo="https://i.imgur.com/rYtbAGZ.png" group-title="Müzik",NR1 Damar
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Number1Dance.tr" tvg-name="NR1 Dance" tvg-logo="https://i.imgur.com/ZM4PSyq.png" group-title="Müzik",NR1 Dance
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerDance.tr" tvg-name="Power Dance" tvg-logo="https://cdn.powergroup.com.tr/image/400x400/powerapp/channels/v3/logo_40.png?v=8" group-title="Müzik",Power Dance
+https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerLove.tr" tvg-name="Power Love" tvg-logo="https://cdn.powergroup.com.tr/image/400x400/powerapp/channels/v3/logo_36.png?v=14" group-title="Müzik",Power Love
+https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkSlow.tr" tvg-name="PowerTürk Slow" tvg-logo="https://cdn.powergroup.com.tr/image/400x400/powerapp/channels/v3/logo_2450.png?v=8" group-title="Müzik",PowerTürk Slow
+https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTaptaze.tr" tvg-name="PowerTürk Taptaze" tvg-logo="https://cdn.powergroup.com.tr/image/400x400/powerapp/channels/v3/logo_43.png?v=8" group-title="Müzik",PowerTürk Taptaze
+https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="powertvakustik.tr" tvg-name="Power TV Akustik" tvg-logo="https://cdn.powergroup.com.tr/image/400x400/powerapp/channels/v3/logo_42.png?v=8" group-title="Müzik",Power TV Akustik
+https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DiyanetTV.tr" tvg-name="Diyanet TV" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-diyanettv.png" group-title="Dini",Diyanet TV
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SemerkandTV.tr" tvg-name="Semerkand TV" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-semerkandtv.png" group-title="Dini",Semerkand TV
@@ -93,6 +147,22 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d91
 https://lbl.netmedya.net/hls/lalegultv.m3u8
 #EXTINF:-1 tvg-id="DostTV.tr" tvg-name="Dost TV" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-dosttv.png" group-title="Dini",Dost TV
 https://dost.stream.emsal.im/tv/live.m3u8
+#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr" tvg-name="Al Zahra Türk TV" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="Dini",Al Zahra Türk TV
+https://live.al-zahratv.com/live/playlist.m3u8
+#EXTINF:-1 tvg-id="madinahtv.tr" tvg-name="Madinah TV" tvg-logo="https://e7.pngegg.com/pngimages/758/259/png-clipart-medina-mecca-television-channel-streaming-media-others-miscellaneous-television.png" group-title="Dini",Madinah TV
+https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/saudi_sunnah-avc1_600000=2-mp4a_145600_ara=3.m3u8
+#EXTINF:-1 tvg-id="MakkahTV.sa" tvg-name="Makkah TV" tvg-logo="https://i.imgur.com/PRPcOi0.png" group-title="Dini",Makkah TV
+https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
+#EXTINF:-1 tvg-id="MCEU.de" tvg-name="MC TV" tvg-logo="https://i.imgur.com/taZpcZt.png" group-title="Dini",MC TV
+https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8
+#EXTINF:-1 tvg-id="mukabeletv.tr" tvg-name="Mukabele TV" tvg-logo="https://i.tmgrup.com.tr/rt/2023/05/08/1683547592840.png" group-title="Dini",Mukabele TV
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RehberTV.tr" tvg-name="Rehber TV" tvg-logo="https://i.imgur.com/fpkaw78.png" group-title="Dini",Rehber TV
+https://cdn4.yayin.com.tr/rehbertv/video.m3u8
+#EXTINF:-1 tvg-id="FashionOne.uk" tvg-name="NR1 Fashion One" tvg-logo="https://i.imgur.com/cyvNhJq.png" group-title="Yaşam",NR1 Fashion One
+http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
+#EXTINF:-1 tvg-id="saglikchannel.tr" tvg-name="Sağlık Channel" tvg-logo="https://ui-avatars.com/api/?name=S+C&size=192&background=163348&color=F6CB76&bold=true&length=2&format=png" group-title="Yaşam",Sağlık Channel
+https://live.euromediacenter.com/saglikchannel/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ASTV.tr" tvg-name="AS TV" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-astv.png" group-title="Yerel TV",AS TV
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 tvg-id="TV42.tr" tvg-name="Kanal 42" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-tv42.png" group-title="Yerel TV",Kanal 42
@@ -115,3 +185,81 @@ https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal58.tr" tvg-name="Kanal 58" tvg-logo="https://raw.githubusercontent.com/citreonberlingo2011-sketch/iptv-liste/3f05d4f76d6f0eeccd6ff40159370a36d533ba6a/tv-kanal58.png" group-title="Yerel TV",Kanal 58
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
+#EXTINF:-1 tvg-id="AnadoluNetTV.tr" tvg-name="AnadoluNet TV" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" group-title="Yerel TV",AnadoluNet TV
+https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
+#EXTINF:-1 tvg-id="ArasTV.tr" tvg-name="Aras TV" tvg-logo="https://i.imgur.com/JsDCyWG.png" group-title="Yerel TV",Aras TV
+https://2.rtmp.org/tv217/yayin.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="BRTV.tr" tvg-name="BRTV" tvg-logo="https://i.imgur.com/U3qlEAp.png" group-title="Yerel TV",BRTV
+https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
+#EXTINF:-1 tvg-id="DenizPostasiTV.tr" tvg-name="Deniz Postası TV" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="Yerel TV",Deniz Postası TV
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+#EXTINF:-1 tvg-id="DimTV.tr" tvg-name="Dim TV" tvg-logo="https://i.imgur.com/X4QFDhk.png" group-title="Yerel TV",Dim TV
+https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/chunks.m3u8
+#EXTINF:-1 tvg-id="erciyestv.tr" tvg-name="Erciyes TV" tvg-logo="https://ui-avatars.com/api/?name=E+T&size=192&background=163348&color=F6CB76&bold=true&length=2&format=png" group-title="Yerel TV",Erciyes TV
+https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist.m3u8
+#EXTINF:-1 tvg-id="ERTV.tr" tvg-name="Er TV" tvg-logo="https://i.imgur.com/VDGEPrD.png" group-title="Yerel TV",Er TV
+https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
+#EXTINF:-1 tvg-id="ETVKayseri.tr" tvg-name="ETV Kayseri" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj" group-title="Yerel TV",ETV Kayseri
+https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
+#EXTINF:-1 tvg-id="GRT.tr" tvg-name="GRT Gaziantep TV" tvg-logo="https://i.imgur.com/eRR0gkC.png" group-title="Yerel TV",GRT Gaziantep TV
+https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8
+#EXTINF:-1 tvg-id="gurbet24tv.tr" tvg-name="Gurbet 24 TV" tvg-logo="https://gurbet24.com/wp-content/uploads/2026/08/cropped-gurbet24tvlogo-192x192.png" group-title="Yerel TV",Gurbet 24 TV
+http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8
+#EXTINF:-1 tvg-id="HunatTV.tr" tvg-name="Hunat TV" tvg-logo="https://i.imgur.com/NrxHGnb.png" group-title="Yerel TV",Hunat TV
+https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
+#EXTINF:-1 tvg-id="hurtv.tr" tvg-name="Hür TV" tvg-logo="https://ui-avatars.com/api/?name=H+T&size=192&background=163348&color=F6CB76&bold=true&length=2&format=png" group-title="Yerel TV",Hür TV
+https://live.euromediacenter.com/hurtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="ikratv.tr" tvg-name="İkra TV" tvg-logo="https://ikratv.com/pwa/512x512.png" group-title="Yerel TV",İkra TV
+https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/chunks.m3u8
+#EXTINF:-1 tvg-id="izmirtime35tv.tr" tvg-name="İzmir Time 35 TV" tvg-logo="https://izmirtime35com.teimg.com/izmirtime35-com/uploads/2023/09/logo.png" group-title="Yerel TV",İzmir Time 35 TV
+https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal12.tr" tvg-name="Kanal 12" tvg-logo="https://i.imgur.com/51xCkXG.png" group-title="Yerel TV",Kanal 12
+https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal15.tr" tvg-name="Kanal 15" tvg-logo="https://i.imgur.com/wb1Cdc9.png" group-title="Yerel TV",Kanal 15
+https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal34.tr" tvg-name="Kanal 34" tvg-logo="https://i.imgur.com/SIaI6Sj.png" group-title="Yerel TV",Kanal 34
+https://live.euromediacenter.com/kanal34/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="kanal53.tr" tvg-name="Kanal 53" tvg-logo="https://ui-avatars.com/api/?name=K+53&size=192&background=163348&color=F6CB76&bold=true&length=3&format=png" group-title="Yerel TV",Kanal 53
+https://kanal53.ozelip.com:3448/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="kanalada.tr" tvg-name="Kanal Ada" tvg-logo="https://kanalada.com/uploads/logo/kanaladapng_3.png" group-title="Yerel TV",Kanal Ada
+http://145.239.58.133:28008/kanalada/kanalada/sec-f5-v1-a1.m3u8?app=supersatforum
+#EXTINF:-1 tvg-id="kanalplus.tr" tvg-name="Kanal Plus" tvg-logo="https://kanalplus.com.tr/resimler/logo.webp" group-title="Yerel TV",Kanal Plus
+https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist.m3u8
+#EXTINF:-1 tvg-id="ktvkonya.tr" tvg-name="KTV Konya" tvg-logo="https://ktvtv.com.tr/writable/uploads/public/logo_dark_1656356391_2d946ec79b8cf4c8ba9a.jpg" group-title="Yerel TV",KTV Konya
+https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8
+#EXTINF:-1 tvg-id="LifeTV.tr" tvg-name="Life TV" tvg-logo="https://i.imgur.com/lWeJxm0.png" group-title="Yerel TV",Life TV
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/chunks.m3u8
+#EXTINF:-1 tvg-id="MaviKaradenizTV.tr" tvg-name="Mavi Karadeniz TV" tvg-logo="https://i.imgur.com/wyWappU.png" group-title="Yerel TV",Mavi Karadeniz TV
+https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
+#EXTINF:-1 tvg-id="olayturk.tr" tvg-name="Olay Türk" tvg-logo="https://www.olayturk.tv/assets/olay-turk-logo-transparent.png" group-title="Yerel TV",Olay Türk
+https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
+#EXTINF:-1 tvg-id="ordubeltv.tr" tvg-name="Ordu Bel TV" tvg-logo="https://www.ordu.bel.tr/public/site-v1/images/indexlogo.png" group-title="Yerel TV",Ordu Bel TV
+https://cdn1-ordubeltv.yayin.com.tr/ordubeltv/ordubeltv/playlist.m3u8
+#EXTINF:-1 tvg-id="rizeturk.tr" tvg-name="Rize Türk HD" tvg-logo="https://ui-avatars.com/api/?name=R+T&size=192&background=163348&color=F6CB76&bold=true&length=2&format=png" group-title="Yerel TV",Rize Türk HD
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="SunRTV.tr" tvg-name="Sun TV" tvg-logo="https://i.imgur.com/64tph9N.png" group-title="Yerel TV",Sun TV
+https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
+#EXTINF:-1 tvg-id="TempoTV.tr" tvg-name="Tempo TV" tvg-logo="https://i.imgur.com/tZpx32y.png" group-title="Yerel TV",Tempo TV
+https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
+#EXTINF:-1 tvg-id="TonTV.tr" tvg-name="Ton TV" tvg-logo="https://i.imgur.com/f0Soeob.png" group-title="Yerel TV",Ton TV
+https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
+#EXTINF:-1 tvg-id="TV264.tr" tvg-name="TV 264" tvg-logo="https://i.imgur.com/tudXdOZ.png" group-title="Yerel TV",TV 264
+https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8?md5=qb_9l3erQIDqZMjbKfALzA&expires=1651666386
+#EXTINF:-1 tvg-id="TV41.tr" tvg-name="TV 41" tvg-logo="https://i.imgur.com/6T472LM.png" group-title="Yerel TV",TV 41
+https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8
+#EXTINF:-1 tvg-id="UrfaNatikTV.tr" tvg-name="UrfaNatik TV" tvg-logo="https://i.imgur.com/8KO0uxn.png" group-title="Yerel TV",UrfaNatik TV
+https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
+#EXTINF:-1 tvg-id="EuroD.tr" tvg-name="Euro D" tvg-logo="https://i.imgur.com/x9kHsXo.png" group-title="Uluslararası",Euro D
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/track_4_1000/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-name="Kanal 7 Avrupa" tvg-logo="https://i.imgur.com/wlfyj5l.png" group-title="Uluslararası",Kanal 7 Avrupa
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/chunklist.m3u8
+#EXTINF:-1 tvg-id="KanalAvrupa.tr" tvg-name="Kanal Avrupa" tvg-logo="https://i.imgur.com/bIGk6RN.png" group-title="Uluslararası",Kanal Avrupa
+https://api-tv27.yayin.com.tr/kanalavrupa/index.m3u8
+#EXTINF:-1 tvg-id="brukselturk.tr" tvg-name="Brüksel Türk" tvg-logo="https://media.brukselturk.be/2022/01/bruksel-logo2.jpg" group-title="Uluslararası",Brüksel Türk
+https://live.euromediacenter.com/brukselturk/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="isvicretv.tr" tvg-name="İsviçre TV" tvg-logo="https://i.hizliresim.com/qg54j1v.png" group-title="Uluslararası",İsviçre TV
+https://i41.ozelip.com:3269/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-name="NDR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="Uluslararası",NDR
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-name="tagesschau24" tvg-logo="https://i.imgur.com/LH0Gctv.png" group-title="Uluslararası",tagesschau24
+https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8

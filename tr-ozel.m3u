@@ -1,117 +1,117 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trt1.png" group-title="Ulusal TV",TRT 1
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1" group-title="Ulusal TV",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-atv.png" group-title="Ulusal TV",ATV
+#EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV" group-title="Ulusal TV",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
-#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="Kanal D" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-kanald.png" group-title="Ulusal TV",Kanal D
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="Kanal D" group-title="Ulusal TV",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-#EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="Show TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-showtv.png" group-title="Ulusal TV",Show TV
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="Show TV" group-title="Ulusal TV",Show TV
 https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558
-#EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-now.png" group-title="Ulusal TV",NOW TV
+#EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW TV" group-title="Ulusal TV",NOW TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
-#EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-tv8.png" group-title="Ulusal TV",TV8
+#EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8" group-title="Ulusal TV",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
-#EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-kanal7.png" group-title="Ulusal TV",Kanal 7
+#EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="Ulusal TV",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7_720p.m3u8
-#EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trt2.png" group-title="Ulusal TV",TRT 2
+#EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2" group-title="Ulusal TV",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TV85.tr" tvg-name="TV8,5" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-tv85.png" group-title="Ulusal TV",TV8,5
+#EXTINF:-1 tvg-id="TV85.tr" tvg-name="TV8,5" group-title="Ulusal TV",TV8,5
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
-#EXTINF:-1 tvg-id="Teve2.tr" tvg-name="teve2" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-teve2.png" group-title="Ulusal TV",teve2
+#EXTINF:-1 tvg-id="Teve2.tr" tvg-name="teve2" group-title="Ulusal TV",teve2
 https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
-#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="Beyaz TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-beyaztv.png" group-title="Ulusal TV",Beyaz TV
+#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="Beyaz TV" group-title="Ulusal TV",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
-#EXTINF:-1 tvg-id="TLCTurkey.tr" tvg-name="TLC" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-tlcturkey.png" group-title="Ulusal TV",TLC
+#EXTINF:-1 tvg-id="TLCTurkey.tr" tvg-name="TLC" group-title="Ulusal TV",TLC
 https://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8
-#EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-dmax.png" group-title="Ulusal TV",DMAX
+#EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX" group-title="Ulusal TV",DMAX
 https://dygvideo.dygdigital.com/live/hls/dmaxdai?m3u8
-#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT Haber" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trthaber.png" group-title="Haber",TRT Haber
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT Haber" group-title="Haber",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
-#EXTINF:-1 tvg-id="NTV.tr" tvg-name="NTV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-ntv.png" group-title="Haber",NTV
+#EXTINF:-1 tvg-id="NTV.tr" tvg-name="NTV" group-title="Haber",NTV
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
-#EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A Haber" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-ahaber.png" group-title="Haber",A Haber
+#EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A Haber" group-title="Haber",A Haber
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
-#EXTINF:-1 tvg-id="HaberturkTV.tr" tvg-name="Habertürk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-haberturktv.png" group-title="Haber",Habertürk
+#EXTINF:-1 tvg-id="HaberturkTV.tr" tvg-name="Habertürk" group-title="Haber",Habertürk
 https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
-#EXTINF:-1 tvg-id="HalkTV.tr" tvg-name="Halk TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-halktv.png" group-title="Haber",Halk TV
+#EXTINF:-1 tvg-id="HalkTV.tr" tvg-name="Halk TV" group-title="Haber",Halk TV
 https://halktv.daioncdn.net/halktv/halktv.m3u8?app=c86957d3-74a7-44da-9ad2-dc358c769609&ce=3
-#EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-name="TGRT Haber" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-tgrthaber.png" group-title="Haber",TGRT Haber
+#EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-name="TGRT Haber" group-title="Haber",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:-1 tvg-id="UlkeTV.tr" tvg-name="Ülke TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-ulketv.png" group-title="Haber",Ülke TV
+#EXTINF:-1 tvg-id="UlkeTV.tr" tvg-name="Ülke TV" group-title="Haber",Ülke TV
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
-#EXTINF:-1 tvg-id="TVNet.tr" tvg-name="TVNET" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-tvnet.png" group-title="Haber",TVNET
+#EXTINF:-1 tvg-id="TVNet.tr" tvg-name="TVNET" group-title="Haber",TVNET
 https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
-#EXTINF:-1 tvg-id="BloombergHT.tr" tvg-name="Bloomberg HT" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-bloomberght.png" group-title="Haber",Bloomberg HT
+#EXTINF:-1 tvg-id="BloombergHT.tr" tvg-name="Bloomberg HT" group-title="Haber",Bloomberg HT
 https://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8
-#EXTINF:-1 tvg-id="APara.tr" tvg-name="A Para" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-apara.png" group-title="Haber",A Para
+#EXTINF:-1 tvg-id="APara.tr" tvg-name="A Para" group-title="Haber",A Para
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
-#EXTINF:-1 tvg-id="Ekoturk.tr" tvg-name="Ekotürk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-ekoturk.png" group-title="Haber",Ekotürk
+#EXTINF:-1 tvg-id="Ekoturk.tr" tvg-name="Ekotürk" group-title="Haber",Ekotürk
 https://cdn.ekoturk.net/hls/master.m3u8
-#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT Spor" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trtspor.png" group-title="Spor",TRT Spor
+#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT Spor" group-title="Spor",TRT Spor
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT Spor Yıldız" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trtsporyildiz.png" group-title="Spor",TRT Spor Yıldız
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT Spor Yıldız" group-title="Spor",TRT Spor Yıldız
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-aspor.png" group-title="Spor",A Spor
+#EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A Spor" group-title="Spor",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-id="TJKTV.tr" tvg-name="TJK TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-tjktv.png" group-title="Spor",TJK TV
+#EXTINF:-1 tvg-id="TJKTV.tr" tvg-name="TJK TV" group-title="Spor",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
-#EXTINF:-1 tvg-id="A2TV.tr" tvg-name="A2" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-a2tv.png" group-title="Sinema ve dizi",A2
+#EXTINF:-1 tvg-id="A2TV.tr" tvg-name="A2" group-title="Sinema ve dizi",A2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-name="TRT Belgesel" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trtbelgesel.png" group-title="Belgesel ve kültür",TRT Belgesel
+#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-name="TRT Belgesel" group-title="Belgesel ve kültür",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTTurk.tr" tvg-name="TRT Türk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trtturk.png" group-title="Belgesel ve kültür",TRT Türk
+#EXTINF:-1 tvg-id="TRTTurk.tr" tvg-name="TRT Türk" group-title="Belgesel ve kültür",TRT Türk
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-name="TRT Avaz" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trtavaz.png" group-title="Belgesel ve kültür",TRT Avaz
+#EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-name="TRT Avaz" group-title="Belgesel ve kültür",TRT Avaz
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT Kurdi" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trtkurdi.png" group-title="Belgesel ve kültür",TRT Kurdi
+#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT Kurdi" group-title="Belgesel ve kültür",TRT Kurdi
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="CiftciTV.tr" tvg-name="Çiftçi TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-ciftcitv.png" group-title="Belgesel ve kültür",Çiftçi TV
+#EXTINF:-1 tvg-id="CiftciTV.tr" tvg-name="Çiftçi TV" group-title="Belgesel ve kültür",Çiftçi TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Çocuk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trtcocuk.png" group-title="Çocuk",TRT Çocuk
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Çocuk" group-title="Çocuk",TRT Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-name="TRT Diyanet Çocuk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trtdiyanetcocuk.png" group-title="Çocuk",TRT Diyanet Çocuk
+#EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-name="TRT Diyanet Çocuk" group-title="Çocuk",TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="MinikaCocuk.tr" tvg-name="Minika Çocuk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-minikacocuk.png" group-title="Çocuk",Minika Çocuk
+#EXTINF:-1 tvg-id="MinikaCocuk.tr" tvg-name="Minika Çocuk" group-title="Çocuk",Minika Çocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="Minika GO" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-minikago.png" group-title="Çocuk",Minika GO
+#EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="Minika GO" group-title="Çocuk",Minika GO
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Müzik" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-trtmuzik.png" group-title="Müzik",TRT Müzik
+#EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Müzik" group-title="Müzik",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-name="PowerTürk TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-powerturktv.png" group-title="Müzik",PowerTürk TV
+#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-name="PowerTürk TV" group-title="Müzik",PowerTürk TV
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTV.tr" tvg-name="Power TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-powertv.png" group-title="Müzik",Power TV
+#EXTINF:-1 tvg-id="PowerTV.tr" tvg-name="Power TV" group-title="Müzik",Power TV
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Number1TV.tr" tvg-name="Number1 TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-number1tv.png" group-title="Müzik",Number1 TV
+#EXTINF:-1 tvg-id="Number1TV.tr" tvg-name="Number1 TV" group-title="Müzik",Number1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="DreamTurk.tr" tvg-name="Dream Türk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-dreamturk.png" group-title="Müzik",Dream Türk
+#EXTINF:-1 tvg-id="DreamTurk.tr" tvg-name="Dream Türk" group-title="Müzik",Dream Türk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-#EXTINF:-1 tvg-id="DiyanetTV.tr" tvg-name="Diyanet TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-diyanettv.png" group-title="Dini",Diyanet TV
+#EXTINF:-1 tvg-id="DiyanetTV.tr" tvg-name="Diyanet TV" group-title="Dini",Diyanet TV
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SemerkandTV.tr" tvg-name="Semerkand TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-semerkandtv.png" group-title="Dini",Semerkand TV
+#EXTINF:-1 tvg-id="SemerkandTV.tr" tvg-name="Semerkand TV" group-title="Dini",Semerkand TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegül TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-lalegultv.png" group-title="Dini",Lalegül TV
+#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegül TV" group-title="Dini",Lalegül TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
-#EXTINF:-1 tvg-id="DostTV.tr" tvg-name="Dost TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-dosttv.png" group-title="Dini",Dost TV
+#EXTINF:-1 tvg-id="DostTV.tr" tvg-name="Dost TV" group-title="Dini",Dost TV
 https://dost.stream.emsal.im/tv/live.m3u8
-#EXTINF:-1 tvg-id="ASTV.tr" tvg-name="AS TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-astv.png" group-title="Yerel TV",AS TV
+#EXTINF:-1 tvg-id="ASTV.tr" tvg-name="AS TV" group-title="Yerel TV",AS TV
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-#EXTINF:-1 tvg-id="TV42.tr" tvg-name="Kanal 42" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-tv42.png" group-title="Yerel TV",Kanal 42
+#EXTINF:-1 tvg-id="TV42.tr" tvg-name="Kanal 42" group-title="Yerel TV",Kanal 42
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
-#EXTINF:-1 tvg-id="AksuTV.tr" tvg-name="Aksu TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-aksutv.png" group-title="Yerel TV",Aksu TV
+#EXTINF:-1 tvg-id="AksuTV.tr" tvg-name="Aksu TV" group-title="Yerel TV",Aksu TV
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-#EXTINF:-1 tvg-id="Kanal23.tr" tvg-name="Kanal 23" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-kanal23.png" group-title="Yerel TV",Kanal 23
+#EXTINF:-1 tvg-id="Kanal23.tr" tvg-name="Kanal 23" group-title="Yerel TV",Kanal 23
 https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
-#EXTINF:-1 tvg-id="KanalFirat.tr" tvg-name="Kanal Fırat" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-kanalfirat.png" group-title="Yerel TV",Kanal Fırat
+#EXTINF:-1 tvg-id="KanalFirat.tr" tvg-name="Kanal Fırat" group-title="Yerel TV",Kanal Fırat
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-#EXTINF:-1 tvg-id="EdessaTV.tr" tvg-name="Edessa TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-edessatv.png" group-title="Yerel TV",Edessa TV
+#EXTINF:-1 tvg-id="EdessaTV.tr" tvg-name="Edessa TV" group-title="Yerel TV",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MercanTV.tr" tvg-name="Mercan TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-mercantv.png" group-title="Yerel TV",Mercan TV
+#EXTINF:-1 tvg-id="MercanTV.tr" tvg-name="Mercan TV" group-title="Yerel TV",Mercan TV
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
-#EXTINF:-1 tvg-id="VuslatTV.tr" tvg-name="Vuslat TV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-vuslattv.png" group-title="Yerel TV",Vuslat TV
+#EXTINF:-1 tvg-id="VuslatTV.tr" tvg-name="Vuslat TV" group-title="Yerel TV",Vuslat TV
 https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
-#EXTINF:-1 tvg-id="Kanal26.tr" tvg-name="Kanal 26" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-kanal26.png" group-title="Yerel TV",Kanal 26
+#EXTINF:-1 tvg-id="Kanal26.tr" tvg-name="Kanal 26" group-title="Yerel TV",Kanal 26
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
-#EXTINF:-1 tvg-id="ESTV.tr" tvg-name="ESTV" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-estv.png" group-title="Yerel TV",ESTV
+#EXTINF:-1 tvg-id="ESTV.tr" tvg-name="ESTV" group-title="Yerel TV",ESTV
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
-#EXTINF:-1 tvg-id="Kanal58.tr" tvg-name="Kanal 58" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/tv-kanal58.png" group-title="Yerel TV",Kanal 58
+#EXTINF:-1 tvg-id="Kanal58.tr" tvg-name="Kanal 58" group-title="Yerel TV",Kanal 58
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8

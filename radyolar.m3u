@@ -1,37 +1,96 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="KRAL-POP.tr" tvg-name="Kral Pop Radyo" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-kral-pop.png" group-title="Radyo - Pop",Kral Pop Radyo
-https://dygedge.radyotvonline.net/kralpop/playlist.m3u8
-#EXTINF:-1 tvg-id="POWERTURK.tr" tvg-name="PowerTürk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-powerturk.png" group-title="Radyo - Pop",PowerTürk
-https://listen.powerapp.com.tr/powerturk/128/icecast.audio
-#EXTINF:-1 tvg-id="SUPER-FM.tr" tvg-name="Süper FM" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-super-fm.png" group-title="Radyo - Pop",Süper FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM.mp3
-#EXTINF:-1 tvg-id="TRT-FM.tr" tvg-name="TRT FM" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-trt-fm.png" group-title="Radyo - Pop",TRT FM
-https://trt.radyotvonline.net/trtfm
-#EXTINF:-1 tvg-id="POP-TR.tr" tvg-name="Pop TR" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-pop-tr.png" group-title="Radyo - Pop",Pop TR
-https://playerservices.streamtheworld.com/api/livestream-redirect/POP_TR.mp3
-#EXTINF:-1 tvg-id="POP90.tr" tvg-name="Pop90" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-pop90.png" group-title="Radyo - Pop",Pop90
-https://playerservices.streamtheworld.com/api/livestream-redirect/POP90.mp3
-#EXTINF:-1 tvg-id="POWERTURK-TAPTAZE.tr" tvg-name="PowerTürk Taptaze" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-powerturk-taptaze.png" group-title="Radyo - Pop",PowerTürk Taptaze
-https://live.powerapp.com.tr/powerturktaptaze/128/playlist.m3u8
-#EXTINF:-1 tvg-id="SLOWTURK.tr" tvg-name="SlowTürk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-slowturk.png" group-title="Radyo - Slow",SlowTürk
-https://stream.radyotvonline.net/hls/play/slowturk.m3u8
-#EXTINF:-1 tvg-id="JOYTURK.tr" tvg-name="JoyTürk" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-joyturk.png" group-title="Radyo - Slow",JoyTürk
-https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK.mp3
-#EXTINF:-1 tvg-id="JOYTURK-AKUSTIK.tr" tvg-name="JoyTürk Akustik" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-joyturk-akustik.png" group-title="Radyo - Slow",JoyTürk Akustik
-https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK.mp3
-#EXTINF:-1 tvg-id="POWERTURK-SLOW.tr" tvg-name="PowerTürk Slow" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-powerturk-slow.png" group-title="Radyo - Slow",PowerTürk Slow
-https://live.powerapp.com.tr/powerturkslow/128/playlist.m3u8
-#EXTINF:-1 tvg-id="POWERTURK-AKUSTIK.tr" tvg-name="PowerTürk Akustik" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-powerturk-akustik.png" group-title="Radyo - Slow",PowerTürk Akustik
-https://live.powerapp.com.tr/powerturkakustik/128/playlist.m3u8
-#EXTINF:-1 tvg-id="TURKUVAZ-ROMANTIK.tr" tvg-name="Turkuvaz Romantik" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-turkuvaz-romantik.png" group-title="Radyo - Slow",Turkuvaz Romantik
-https://trkvz-radyolar.ercdn.net/turkuvazromantik/playlist.m3u8
-#EXTINF:-1 tvg-id="TRT-RADYO-HABER.tr" tvg-name="TRT Radyo Haber" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-trt-radyo-haber.png" group-title="Radyo - Haber",TRT Radyo Haber
-https://trt.radyotvonline.net/trthaber
-#EXTINF:-1 tvg-id="NTV-RADYO.tr" tvg-name="NTV Radyo" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-ntv-radyo.png" group-title="Radyo - Haber",NTV Radyo
-https://dygedge.radyotvonline.net/ntvradyo/playlist.m3u8
-#EXTINF:-1 tvg-id="CNN-TURK-RADYO.tr" tvg-name="CNN TÜRK Radyo" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-cnn-turk-radyo.png" group-title="Radyo - Haber",CNN TÜRK Radyo
-https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8
-#EXTINF:-1 tvg-id="A-HABER-RADYO.tr" tvg-name="A Haber Radyo" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-a-haber-radyo.png" group-title="Radyo - Haber",A Haber Radyo
-https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
-#EXTINF:-1 tvg-id="A-PARA-RADYO.tr" tvg-name="A Para Radyo" tvg-logo="https://citreonberlingo2011-sketch.github.io/iptv-liste/radio-a-para-radyo.png" group-title="Radyo - Haber",A Para Radyo
-https://trkvz-radyolar.ercdn.net/apararadyo/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",dinamo.fm caffe
+http://channels.dinamo.fm/caffe-mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",dinamo.fm deep
+http://channels.dinamo.fm/deep-mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",dinamo.fm discotheque
+http://channels.dinamo.fm/discotheque-mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",dinamo.fm locodyno
+http://channels.dinamo.fm/locodyno-mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",dinamo.fm sleep
+http://channels.dinamo.fm/sleep-mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",dinamo.fm smog
+http://channels.dinamo.fm/smog-mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",FG 93.8
+https://edge1.radyotvonline.net/shoutcast/play/fg
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",HOUSELAND TURKEY
+https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",MaxFM
+http://live.radyotvonline.com:8090/;
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",Powerturk R&B Hip Hop
+https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",POWER XL TURKEY
+https://listen.powerapp.com.tr/powerextralounge/abr/powerextralounge/96/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",Radyo Eksen 96.2
+http://eksenwmp.radyotvonline.com/;stream.mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",Radyo ODTÜ
+http://stream.radyoodtu.com.tr/;
+#EXTINF:-1 radio="true" group-title="Radyo - Alternatif ve elektronik",Radyo ODTU - Rock
+http://stream.radyoodtu.com.tr/rock
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",90lar turkey
+http://37.247.98.8/stream/166/
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",Altın Şarkılar
+https://moondigitalmaster.radyotvonline.net/altinsarkilar/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",Aşk FM
+http://yayin.asymedya.com:8020/;
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",Avrasya Türk Radyo
+https://sslyayin.netyayin.net:10909/
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",baba radyo
+https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",DamarTurk FM
+https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",EFSANE 4LÜ TURKEY
+https://moondigitalmaster.radyotvonline.net/efsane4lu/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",KRAL FM
+https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",retro turk
+http://20103.live.streamtheworld.com:80/RETROTURKAAC_SC
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",S1lhoutte Arabesk FM
+https://yayin.radyoarabesk.com.tr:8000/stream
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",TRT Nağme
+https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Arabesk ve nostalji",Turkuvaz Musiki
+https://trkvz-radyolar.ercdn.net/turkuvazmusiki/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Dini",Akra FM
+https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Dini",Diyanet Kur'an Radyo
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Dini",Dost FM
+http://yayin.dostfm.com:8920/;.mp3?no_dl
+#EXTINF:-1 radio="true" group-title="Radyo - Dini",Gözyaşı FM
+http://yayin1.canliyayin.org:8700/;*.mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Dini",LALEGÜL FM
+https://icecast.netmedya.net/lalegulfm
+#EXTINF:-1 radio="true" group-title="Radyo - Dini",Ribat FM
+http://yayin1.canliyayin.org:7010/;*.mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Dini",Risalet Radyo
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Dini",Vav Radyo
+https://trkvz-radyolar.ercdn.net/radyovav/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",Axa Rojava
+https://stream.zeno.fm/h6mn2c8ha8zuv
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",Azadi Fm
+https://amed.ozelip.com/8040/;
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",BABYLAND TURKEY
+https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",BAYRAM FM TURKEY
+https://sslyayin.netyayin.net/3442/stream
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",BİLECİK FM TURKEY
+http://bilecikfm.kesintisizyayin.com:9980/
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",Can Radyo
+http://yayin1.yayindakiler.com:3124/;
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",Denge Gundeme
+http://kesintisizyayin.com:1656/
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",Dost Radyo
+http://yayin1.yayindakiler.com:3156/
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",GÖKKUŞAĞI RADYO TURKEY
+http://gokkusagiradyo.kesintisizyayin.com:8008/
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",Gundi Fm
+http://gundifm.ozelip.com:7830/;
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",Havin FM
+http://yayin6.radyohizmeti.com:7050/;stream.mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",HAYATMİX
+https://hayatmix.yayin.com.tr/mp3
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",Hemdem Radyo
+http://yayin.hemdemradyo.com/
+#EXTINF:-1 radio="true" group-title="Radyo - Diğer",KUZEY FM TURKEY
